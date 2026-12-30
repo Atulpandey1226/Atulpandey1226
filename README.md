@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:0E7490&height=190&section=header&text=Atul%20Pandey&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Data%20Science%20%7C%20ML%20%7C%20AI%20apps%20for%20real%20Indian%20businesses&descSize=16&descAlignY=56" alt="Atul Pandey" />
 
 <a href="https://atulpandey1226.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/Atulpandey1226?tab=repositories"><img src="https://img.shields.io/badge/43%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="https://github.com/Atulpandey1226?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 <a href="mailto:atul1226@hotmail.com"><img src="https://img.shields.io/badge/Email-0E7490?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=Atulpandey1226&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" alt="Profile views" />
 
@@ -173,25 +173,34 @@ questions and a timed mock exam. No VM needed.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Atulpandey1226&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&icon_color=0E9488&title_color=0E9488" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Atulpandey1226&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&icon_color=0F766E&title_color=0F766E" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Atulpandey1226&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&title_color=0E9488" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atulpandey1226&layout=compact&langs_count=8&hide_border=true&title_color=0F766E" alt="Top languages" />
-</picture>
+<img src="https://img.shields.io/badge/Public%20repos-43-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="43 public repositories" />
+<img src="https://img.shields.io/badge/Commits%20in%202026-397-0E7490?style=for-the-badge&logo=git&logoColor=white" alt="397 commits in 2026" />
+<img src="https://img.shields.io/github/followers/Atulpandey1226?style=for-the-badge&logo=github&logoColor=white&color=155E75&label=Followers" alt="Followers" />
+<img src="https://img.shields.io/badge/Lines%20of%20code-5.1%20MB-134E4A?style=for-the-badge&logo=codeforces&logoColor=white" alt="5.1 MB of code" />
+
+</div>
+
+**What I actually write** — 5.1 MB of code across 52 repositories:
+
+| | | |
+|---|---|---|
+| TypeScript | `████████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░` | 26.2% |
+| Python | `███████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░` | 25.2% |
+| JavaScript | `███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 18.2% |
+| HTML | `███████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 13.8% |
+| Jupyter Notebook | `██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 12.8% |
+| CSS · Shell · PL/pgSQL | `██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 3.6% |
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Atulpandey1226&hide_border=true&theme=tokyonight&ring=0E9488&fire=0E9488&currStreakLabel=0E9488" />
   <img src="https://streak-stats.demolab.com?user=Atulpandey1226&hide_border=true&ring=0F766E&fire=0F766E&currStreakLabel=0F766E" alt="Contribution streak" />
 </picture>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Atulpandey1226&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Atulpandey1226&bg_color=00000000&color=0F766E&line=0E9488&point=0E7490&area=true&hide_border=true&custom_title=Commits%20over%20the%20last%20year" alt="Commit activity over the last year" />
 
 </div>
-
----
 
 ### Currently
 
