@@ -182,7 +182,7 @@ questions and a timed mock exam. No VM needed.
 
 **What I actually write** — 5.1 MB of code across 52 repositories:
 
-| | | |
+| Language | Share | |
 |---|---|---|
 | TypeScript | `████████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░` | 26.2% |
 | Python | `███████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░` | 25.2% |
