@@ -176,7 +176,7 @@ questions and a timed mock exam. No VM needed.
 <img src="https://img.shields.io/badge/Public%20repos-43-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="43 public repositories" />
 <img src="https://img.shields.io/badge/Commits%20in%202026-397-0E7490?style=for-the-badge&logo=git&logoColor=white" alt="397 commits in 2026" />
 <img src="https://img.shields.io/github/followers/Atulpandey1226?style=for-the-badge&logo=github&logoColor=white&color=155E75&label=Followers" alt="Followers" />
-<img src="https://img.shields.io/badge/Lines%20of%20code-5.1%20MB-134E4A?style=for-the-badge&logo=codeforces&logoColor=white" alt="5.1 MB of code" />
+<img src="https://img.shields.io/badge/Code%20written-5.1%20MB-134E4A?style=for-the-badge&logo=codeforces&logoColor=white" alt="5.1 MB of code written" />
 
 </div>
 
